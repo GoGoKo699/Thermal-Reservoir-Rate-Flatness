@@ -41,6 +41,7 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/math-runtime" playwright@1.56.1 mathjax-full@3.2.1
           node "$RUNNER_TEMP/math-runtime/node_modules/playwright/cli.js" install chromium
       - name: Probe the hosted README at both widths
+        continue-on-error: true
         run: |
           export NODE_PATH="$RUNNER_TEMP/math-runtime/node_modules"
           node verification/hosted_math/probe_hosted_math.cjs \
@@ -62,16 +63,27 @@ jobs:
             --revision "$CAPTURE_REVISION"
             --contract verification/hosted_math/headline-contract.json
           )
-          if "${capture[@]}" --output "$RUNNER_TEMP/hosted-math"; then
-            exit 0
-          fi
-          report="$RUNNER_TEMP/hosted-math/hosted-report.json"
-          if test -f "$report" && grep -Eq 'HTTP (502|503|504)' "$report"; then
-            mv "$RUNNER_TEMP/hosted-math" "$RUNNER_TEMP/hosted-math-first"
-            "${capture[@]}" --resume-from "$RUNNER_TEMP/hosted-math-first" --output "$RUNNER_TEMP/hosted-math"
-          else
-            exit 1
-          fi
+          previous=""
+          for attempt in 1 2 3 4 5; do
+            current="$RUNNER_TEMP/hosted-math-attempt-$attempt"
+            resume=()
+            if test -n "$previous"; then
+              resume=(--resume-from "$previous")
+            fi
+            if "${capture[@]}" "${resume[@]}" --output "$current"; then
+              mv "$current" "$RUNNER_TEMP/hosted-math"
+              exit 0
+            fi
+            report="$current/hosted-report.json"
+            if test "$attempt" -eq 5 || ! test -f "$report" || ! grep -Eq "HTTP (502|503|504)" "$report"; then
+              if test -d "$current"; then
+                mv "$current" "$RUNNER_TEMP/hosted-math"
+              fi
+              exit 1
+            fi
+            previous="$current"
+            sleep "$((8 * attempt))"
+          done
       - name: Print capture verdict and integrity information
         if: always()
         run: |
