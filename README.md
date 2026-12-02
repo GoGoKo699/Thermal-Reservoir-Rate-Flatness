@@ -2,7 +2,7 @@
 
 **How much spatial support does a fermionic reservoir need to prepare thermal correlations at a prescribed relaxation rate?** For a one-dimensional hopping chain at fixed positive temperature, allowing a small variation in the rates changes the optimal accuracy law.
 
-Let $`R`$ be the jump support diameter in lattice spacings and normalize the maximum occupation relaxation rate to one. The rate lies in $`[1-\eta,1]`$ at every momentum. For fixed $`B=2\beta |J|\gt 0`$, let $`\kappa=\operatorname{arsinh}(\pi/B)`$. The error is the largest absolute stationary occupation error over the Brillouin zone, equivalently the one-particle covariance operator norm error.
+Let $`R`$ be the jump support diameter in lattice spacings and normalize the maximum occupation relaxation rate to one. The rate lies in $`[1-\eta,1]`$ at every momentum. For fixed $`B=2\beta |J|\gt 0`$, let $`\kappa=\mathrm{arsinh}(\pi/B)`$. The error is the largest absolute stationary occupation error over the Brillouin zone, equivalently the one-particle covariance operator norm error.
 
 | Allowed rate variation | Optimal stationary covariance error |
 | --- | --- |

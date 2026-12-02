@@ -10,7 +10,7 @@ E_R(\eta)=\inf_{p,q}\left\|\frac{p}{p+q}-f(x(\cdot))\right\|_\infty,
 
 where $`0\le\eta\lt 1`$. The range constraint is equivalent to $`p,q`$ being nonnegative trigonometric polynomials of degree at most $`R`$. One direction follows by taking squared moduli of the jump symbols. For the other direction, Fejér–Riesz factorization realizes each rate with a single translated template, as shown in the [reservoir model](model.md).
 
-Set $`\kappa=\operatorname{arsinh}(\pi/B)`$. The two asymptotic laws are
+Set $`\kappa=\mathrm{arsinh}(\pi/B)`$. The two asymptotic laws are
 
 ```math
 \begin{aligned}
@@ -35,7 +35,7 @@ Its boundary values on $`|z|=1`$ are the target occupation. The poles of $`f`$ o
 D=\frac{2}{B(1+\rho^{-2})}.
 ```
 
-Choose a fixed $`r`$ with $`\rho\lt r\lt \exp(\operatorname{arsinh}(3\pi/B))`$. For $`n\ge1`$, let $`c_n`$ be the Fourier coefficient with convention
+Choose a fixed $`r`$ with $`\rho\lt r\lt \exp(\mathrm{arsinh}(3\pi/B))`$. For $`n\ge1`$, let $`c_n`$ be the Fourier coefficient with convention
 
 ```math
 c_n=\frac{1}{2\pi}\int_{-\pi}^{\pi}F(e^{ik})e^{-ink}\,dk.

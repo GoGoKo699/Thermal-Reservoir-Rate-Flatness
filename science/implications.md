@@ -2,7 +2,7 @@
 
 ## What changes with the rate constraint
 
-For fixed $`B=2\beta|J|\gt 0`$, set $`\kappa=\operatorname{arsinh}(\pi/B)`$ and let $`L=\log(1/\varepsilon)`$. Inverting the [minimax bounds](minimax.md) gives the least jump diameter for uniform stationary covariance error at most $`\varepsilon`$:
+For fixed $`B=2\beta|J|\gt 0`$, set $`\kappa=\mathrm{arsinh}(\pi/B)`$ and let $`L=\log(1/\varepsilon)`$. Inverting the [minimax bounds](minimax.md) gives the least jump diameter for uniform stationary covariance error at most $`\varepsilon`$:
 ```math
 R_{\min}(\varepsilon,0)=\frac{L}{\kappa}+O_B(1),\qquad
 R_{\min}(\varepsilon,\eta)=(1+o(1))\frac{L}{2\log L}

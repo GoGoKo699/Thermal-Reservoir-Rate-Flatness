@@ -1,6 +1,6 @@
 # How small can the rate variation be?
 
-Fix $`B=2\beta|J|\gt 0`$, set $`x=B\cos k`$, and write $`f(k)=(1+e^x)^{-1}`$. The steady occupation of a range-$`R`$ reservoir is $`n=p/\Gamma`$, where $`p`$ is the gain rate, $`q`$ is the loss rate, and $`\Gamma=p+q`$. The rates are nonnegative trigonometric polynomials of degree at most $`R`$. The admissible band is $`1-\eta\leq\Gamma\leq1`$, and $`E_R(\eta)`$ is the infimum of $`\|n-f\|_\infty`$ on the continuous Brillouin zone. Let $`\kappa=\operatorname{arsinh}(\pi/B)`$.
+Fix $`B=2\beta|J|\gt 0`$, set $`x=B\cos k`$, and write $`f(k)=(1+e^x)^{-1}`$. The steady occupation of a range-$`R`$ reservoir is $`n=p/\Gamma`$, where $`p`$ is the gain rate, $`q`$ is the loss rate, and $`\Gamma=p+q`$. The rates are nonnegative trigonometric polynomials of degree at most $`R`$. The admissible band is $`1-\eta\leq\Gamma\leq1`$, and $`E_R(\eta)`$ is the infimum of $`\|n-f\|_\infty`$ on the continuous Brillouin zone. Let $`\kappa=\mathrm{arsinh}(\pi/B)`$.
 
 The crossover is at the exponential scale $`e^{-\kappa R}`$. If $`\eta_R\leq M e^{-\kappa R}`$ for a fixed $`M`$, then $`E_R(\eta_R)=\Theta_{B,M}(e^{-\kappa R})`$. More generally,
 
@@ -27,7 +27,7 @@ Use the Fourier convention $`\widehat g_n=(2\pi)^{-1}\int_{-\pi}^\pi g(k)e^{-ink
 ```math
 \widehat f_n=(-1)^{(n+1)/2}\sum_{m=0}^{\infty} w_m t_m^{n},\qquad
 t_m=e^{-\kappa_m},\qquad w_m=\frac{2}{B\cosh\kappa_m},\qquad
-\kappa_m=\operatorname{arsinh}\!\left(\frac{(2m+1)\pi}{B}\right).
+\kappa_m=\mathrm{arsinh}\!\left(\frac{(2m+1)\pi}{B}\right).
 ```
 
 This follows by applying $`f(x)=\tfrac12-\sum_{m\geq0}[1/(x-i(2m+1)\pi)+1/(x+i(2m+1)\pi)]`$ at $`x=B\cos k`$. The two terms of each pair are summed together, giving uniform convergence for real $`k`$. For a pole pair, the Fourier coefficient follows from the geometric expansion of $`1/(z-\cos k)`$, taking the branch of $`\sqrt{z^2-1}`$ for which $`|z-\sqrt{z^2-1}|\lt 1`$. The paired partial fractions follow by differentiating the infinite product for $`\cosh(x/2)`$. In particular $`t_0=e^{-\kappa}`$, and the higher $`t_m`$ decrease strictly to zero. [DLMF §4.36.2](https://dlmf.nist.gov/4.36.E2)
@@ -107,7 +107,7 @@ p(k)=\frac{s_{m,D}(x)P_m(-x)}{1+\eta_R/2},\qquad
 q(k)=\frac{s_{m,D}(x)P_m(x)}{1+\eta_R/2}.
 ```
 
-Both are positive for sufficiently large $`R`$. The common scaling puts $`\Gamma`$ in $`[1-\eta_R,1]`$, and the common factor cancels in $`p/\Gamma`$. Each rate has trigonometric degree at most $`R`$, so spectral factorization realizes it with one jump per site. The Padé residual bound gives $`\log\|p/\Gamma-f\|_\infty\leq-2m\log m+O_B(m)`$, yielding the stated estimate.
+Both are positive for sufficiently large $`R`$. The common scaling puts $`\Gamma`$ in $`[1-\eta_R,1]`$, and the common factor cancels in $`p/\Gamma`$. Each rate has trigonometric degree at most $`R`$, so spectral factorization realizes the pair with one gain and one loss jump per site. The Padé residual bound gives $`\log\|p/\Gamma-f\|_\infty\leq-2m\log m+O_B(m)`$, yielding the stated estimate.
 
 ## Coupling precision
 

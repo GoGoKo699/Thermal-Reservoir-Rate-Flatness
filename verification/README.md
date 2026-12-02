@@ -8,7 +8,7 @@ python3 verification/run_checks.py
 
 The verifier uses exact fractions for the Padé coefficients, their vanishing and nonvanishing residual coefficients, and the finite-difference identity that reconstructs the rate numerator in the lower bound. It also checks the rate budget and the arithmetic behind the uniform-error witness at $`B=2\beta \lvert J\rvert=1`$.
 
-For each diameter $`R`$, the witness uses $`p=sA_R(-x)`$ and $`q=sA_R(x)`$, with $`x=\cos k`$ and $`s=1/[2\cosh(1/2)]`$. Positive Padé coefficients bounded by those of $`e^{x/2}`$ certify $`p,q\gt 0`$ and $`0.88\lt \operatorname{sech}(1/2)\le\Gamma=p+q\le1`$ for every $`x\in[-1,1]`$. Positivity and trigonometric degree at most $`R`$ give the finite-support factors by Fejér–Riesz.
+For each diameter $`R`$, the witness uses $`p=sP_R(-x)`$ and $`q=sP_R(x)`$, with $`x=\cos k`$ and $`s=1/[2\cosh(1/2)]`$. Positive Padé coefficients bounded by those of $`e^{x/2}`$ certify $`p,q\gt 0`$ and $`0.88\lt \mathrm{sech}(1/2)\le\Gamma=p+q\le1`$ for every $`x\in[-1,1]`$. Positivity and trigonometric degree at most $`R`$ give the finite-support factors by Fejér–Riesz.
 
 | Diameter $`R`$ | Uniform error of the $`0.12`$-ripple witness is smaller than | Largest error on 513 grid points | Every flat-rate error is larger than |
 | ---: | ---: | ---: | ---: |
@@ -16,7 +16,7 @@ For each diameter $`R`$, the witness uses $`p=sA_R(-x)`$ and $`q=sA_R(x)`$, with
 | 6 | $`8.68995878617\times10^{-14}`$ | $`3.48500892507\times10^{-14}`$ | $`1.32260381659\times10^{-6}`$ |
 | 8 | $`1.09225223558\times10^{-19}`$ | $`4.35949238093\times10^{-20}`$ | $`3.19051096568\times10^{-8}`$ |
 
-The uniform upper certificate is $`(R!)^2/[2(2R)!(2R+1)!]`$. It follows by bounding $`e^{tx}/(1+e^x)\le1`$ for $`0\le t\le1`$ in the Padé integral remainder and using $`A_R(x)+A_R(-x)\ge2`$.
+The uniform upper certificate is $`(R!)^2/[2(2R)!(2R+1)!]`$. It follows by bounding $`e^{tx}/(1+e^x)\le1`$ for $`0\le t\le1`$ in the Padé integral remainder and using $`P_R(x)+P_R(-x)\ge2`$.
 
 The flat-rate certificate uses the first odd Fourier mode $`n\gt R`$, where the nearest pole pair contributes $`2/[\sqrt{1+\pi^2}(\sqrt{1+\pi^2}+\pi)^n]`$ in magnitude. Contributions from the remaining pole pairs have the same phase. The verifier encloses $`\pi`$ by Machin's formula and bounds the square root from above with exact integer arithmetic, so the stated comparisons use conservative rounding.
 

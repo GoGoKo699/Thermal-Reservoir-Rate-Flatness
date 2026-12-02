@@ -177,7 +177,7 @@ The selected source is Ángel Rivas and Susana F. Huelga, *Open Quantum Systems.
 
 **Central question.** Which singularities set the flat-rate exponent?
 
-**Understanding target.** Trace a Fermi–Dirac pole at $`x=\pm i\pi`$ through $`x=B\cos k`$. The closest poles have distance $`\kappa=\operatorname{arsinh}(\pi/B)`$ from the real momentum line.
+**Understanding target.** Trace a Fermi–Dirac pole at $`x=\pm i\pi`$ through $`x=B\cos k`$. The closest poles have distance $`\kappa=\mathrm{arsinh}(\pi/B)`$ from the real momentum line.
 
 **Dependencies and story role.** M02 and M10. This identifies the decay scale in the Fourier tail.
 

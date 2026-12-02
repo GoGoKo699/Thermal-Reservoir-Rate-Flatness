@@ -1,6 +1,6 @@
 # Reservoir model and physical rates
 
-The target is the grand-canonical Gibbs state of a one-dimensional hopping chain at half filling. Let $`N`$ be the number of fermionic sites on a periodic ring, and write
+The target is the grand-canonical Gibbs state of a one-dimensional hopping chain at zero chemical potential. This gives half filling in the continuous momentum symbol and on even rings. Let $`N`$ be the number of fermionic sites on a periodic ring, and write
 ```math
 c_k=N^{-1/2}\sum_{j=0}^{N-1} e^{-ikj}c_j,
 \qquad k\in K_N=\left\{2\pi j/N:0\le j\lt N\right\}.
@@ -36,12 +36,12 @@ Restoring a physical cap multiplies all rates by that cap and divides the relaxa
 
 ## Covariance evolution and stationary state
 
-For one momentum, the occupation $`n(k,t)=\operatorname{Tr}(\rho_t c_k^\dagger c_k)`$ obeys
+For one momentum, the occupation $`n(k,t)=\mathrm{Tr}(\rho_t c_k^\dagger c_k)`$ obeys
 ```math
 \dot n(k,t)=p(k)-\Gamma(k)n(k,t),
 \qquad n_*(k)=\frac{p(k)}{\Gamma(k)}.
 ```
-More generally, take $`C_{ij}=\operatorname{Tr}(\rho c_j^\dagger c_i)`$ in a one-particle basis, $`h`$ the one-particle Hamiltonian, and $`P,Q`$ the positive rate matrices. A jump $`\sum_i u_i c_i^\dagger`$ contributes $`uu^\dagger`$ to $`P`$. A jump $`\sum_i\overline{v_i}c_i`$ contributes $`vv^\dagger`$ to $`Q`$. The covariance equation is
+More generally, take $`C_{ij}=\mathrm{Tr}(\rho c_j^\dagger c_i)`$ in a one-particle basis, $`h`$ the one-particle Hamiltonian, and $`P,Q`$ the positive rate matrices. A jump $`\sum_i u_i c_i^\dagger`$ contributes $`uu^\dagger`$ to $`P`$. A jump $`\sum_i\overline{v_i}c_i`$ contributes $`vv^\dagger`$ to $`Q`$. The covariance equation is
 ```math
 \dot C=-i[h,C]-\tfrac12\{P+Q,C\}+P.
 ```
@@ -50,7 +50,7 @@ This follows from the adjoint dissipator identity $`\mathcal D[L]^\dagger(A)=\tf
 \|C(t)-C_*\|\le e^{-(1-\eta)t}\|C(0)-C_*\|.
 ```
 
-On a finite ring, the complete stationary density matrix is diagonal in the momentum occupation basis with independent Bernoulli occupations of probabilities $`n_*(k)`$. On the diagonal, each momentum implements the independent two-state update with rates $`p(k),q(k)`$. Off-diagonal matrix units also decay. For an ordered Fock basis and an operator $`|u\rangle\langle v|`$, the componentwise difference $`u-v`$ is invariant under the generator. Whenever $`u_k\ne v_k`$, the anticommutator terms contribute decay $`\Gamma(k)/2`$ and the two jump terms vanish for that mode. Whenever $`u_k=v_k`$, the jump terms form the same two-state update up to a sign on the off-diagonal rates from the fermion ordering. That sign is $`\sigma_k=(-1)^{\sum_{j\lt k}(u_j+v_j)}`$, determined by the fixed earlier mismatches. Conjugating the two-state update by $`\operatorname{diag}(1,\sigma_k)`$ removes it. The coherent term adds only a constant imaginary shift in each difference sector. Thus the nonzero eigenvalues have real parts bounded above by $`-\min_k\Gamma(k)/2`$. On the parity-even operator sector the bound improves to $`-\min_k\Gamma(k)`$, since a nonempty mismatch set then has at least two elements. There is a unique stationary density matrix, and convergence holds from every physical input. Uniform-in-dimension many-body trace mixing would require an additional estimate.
+On a finite ring, the complete stationary density matrix is diagonal in the momentum occupation basis with independent Bernoulli occupations of probabilities $`n_*(k)`$. On the diagonal, each momentum implements the independent two-state update with rates $`p(k),q(k)`$. Off-diagonal matrix units also decay. For an ordered Fock basis and an operator $`|u\rangle\langle v|`$, the componentwise difference $`u-v`$ is invariant under the generator. Whenever $`u_k\ne v_k`$, the anticommutator terms contribute decay $`\Gamma(k)/2`$ and the two jump terms vanish for that mode. Whenever $`u_k=v_k`$, the jump terms form the same two-state update up to a sign on the off-diagonal rates from the fermion ordering. That sign is $`\sigma_k=(-1)^{\sum_{j\lt k}(u_j+v_j)}`$, determined by the fixed earlier mismatches. Conjugating the two-state update by $`\mathrm{diag}(1,\sigma_k)`$ removes it. The coherent term adds only a constant imaginary shift in each difference sector. Thus the nonzero eigenvalues have real parts bounded above by $`-\min_k\Gamma(k)/2`$. On the parity-even operator sector the bound improves to $`-\min_k\Gamma(k)`$, since a nonempty mismatch set then has at least two elements. There is a unique stationary density matrix, and convergence holds from every physical input. Uniform-in-dimension many-body trace mixing would require an additional estimate.
 
 The optimization studied here is
 ```math
