@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     env:
-      CAPTURE_REVISION: ${{ github.event.pull_request.base.sha }}
+      CAPTURE_REVISION: "a8a3888e515a90f4ac83e614bbd7bb58bf1e6bd7"
     steps:
       - name: Check out the validation helpers
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
