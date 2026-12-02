@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "expressions": [
+    {
+      "path": "README.md",
+      "index": 5,
+      "source_sha256": "d1b26e13d7644eea66560dd828d85108210526dc849b4292ed3bcb93c4624904",
+      "required_text": [
+        "Θ",
+        "κ",
+        "R"
+      ]
+    },
+    {
+      "path": "README.md",
+      "index": 7,
+      "source_sha256": "6efb836f5ddd82a79cb87879ab0ec0028275af87bf93bb85b8cb712aff50809c",
+      "required_text": [
+        "exp",
+        "2RlogR",
+        "η"
+      ]
+    },
+    {
+      "path": "README.md",
+      "index": 13,
+      "source_sha256": "65767d47bb198440e2e9a274527bd7a28f71f835970bea0cdf960eb8414fbf79",
+      "required_text": [
+        "η",
+        "κ",
+        "→∞"
+      ]
+    },
+    {
+      "path": "README.md",
+      "index": 20,
+      "source_sha256": "4b6bbbea65d49ae857a463c3c7f83adfd5a8b71c1d3370d79a7ea8cd6a8ad8d6",
+      "required_text": [
+        "8.70",
+        "×10",
+        "14"
+      ]
+    },
+    {
+      "path": "README.md",
+      "index": 21,
+      "source_sha256": "e14c28a80805398a5c65d68adb1bd309a4b37b0c65cb8b361c7034e34e0e1dd7",
+      "required_text": [
+        "1.32",
+        "×10",
+        "6"
+      ]
+    }
+  ]
+}
