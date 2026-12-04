@@ -4,6 +4,7 @@ From the repository root, run the Python standard-library verifier.
 
 ```sh
 python3 verification/run_checks.py
+python3 verification/check_finite_ring.py
 ```
 
 The verifier uses exact fractions for the Padé coefficients, their vanishing and nonvanishing residual coefficients, and the finite-difference identity that reconstructs the rate numerator in the lower bound. It also checks the rate budget and the arithmetic behind the uniform-error witness at $`B=2\beta \lvert J\rvert=1`$.
@@ -21,3 +22,7 @@ The uniform upper certificate is $`(R!)^2/[2(2R)!(2R+1)!]`$. It follows by bound
 The flat-rate certificate uses the first odd Fourier mode $`n\gt R`$, where the nearest pole pair contributes $`2/[\sqrt{1+\pi^2}(\sqrt{1+\pi^2}+\pi)^n]`$ in magnitude. Contributions from the remaining pole pairs have the same phase. The verifier encloses $`\pi`$ by Machin's formula and bounds the square root from above with exact integer arithmetic, so the stated comparisons use conservative rounding.
 
 The grid evaluates the covariance $`p/(p+q)`$ against $`1/(1+e^x)`$ at $`x=j/256`$ for $`j=-256,\ldots,256`$ with 75 decimal digits of working precision. These samples corroborate the finite witness. The analytic certificates apply throughout the continuum interval and the approximation proofs establish the asymptotic laws.
+
+## Whole-state certificate on a 64-site ring
+
+The second command certifies the [finite-ring example](../science/finite_ring_optimum.md#a-finite-ring-with-certified-separation) at $`B=1`$ and diameter six. Discrete orthogonality excludes the seventh Fourier mode from every flat-rate design. A geometric alias bound transfers the continuum pole certificate to the sampled mode. The product affinity then gives a trace-distance lower certificate greater than $`5.59\times10^{-11}`$. For the 12% ripple construction the existing Padé certificate and Pinsker's inequality give trace distance smaller than $`1.22\times10^{-12}`$. The inequalities against the common tolerance $`10^{-11}`$ use exact rational arithmetic.

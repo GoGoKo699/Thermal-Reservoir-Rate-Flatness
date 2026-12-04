@@ -11,7 +11,7 @@ The selected source is Ángel Rivas and Susana F. Huelga, *Open Quantum Systems.
 | [M09–M12](#m09-an-error-criterion-across-momenta) | Covariance error and the reservoir optimization |
 | [M13–M16](#m13-the-flat-rate-reduction) | Flat-rate upper and lower bounds |
 | [M17–M24](#m17-padé-polynomials-for-thermal-odds) | Physical Padé construction, converse and finite-range witness |
-| [M25–M30](#m25-rate-variation-below-the-flat-error-scale) | Shrinking tolerance, exact stationarity, scope and synthesis |
+| [M25–M30](#m25-rate-variation-below-the-flat-error-scale) | Shrinking tolerance, exact stationarity and whole-state accuracy |
 
 ## Phase I · Background and preliminaries
 
@@ -349,30 +349,30 @@ The selected source is Ángel Rivas and Susana F. Huelga, *Open Quantum Systems.
 
 **Dependencies and story role.** M02, M06 and M21–M22. This links the approximation question to the exact target.
 
-**Conceptual connection.** The continuum minimax theorem implies a uniform error guarantee on any sampled ring. A finite-size optimum may depend on the tested momenta and needs its own argument.
+**Conceptual connection.** The continuum minimax theorem implies a uniform error guarantee on any sampled ring. With sampled rates, Fourier orthogonality also links the uniform and discrete approximation problems when the supported degrees are small enough.
 
-**Sources.** [Implications](../science/implications.md#exact-stationarity-and-thermal-rate-ratios), [Rivas–Huelga §6.2.8](https://arxiv.org/pdf/1104.5242v2#page=73).
+**Sources.** [Implications](../science/implications.md#exact-stationarity-and-thermal-rate-ratios), [Sampled relaxation band](../science/finite_ring_optimum.md#extend-the-sampled-rate-band), [Rivas–Huelga §6.2.8](https://arxiv.org/pdf/1104.5242v2#page=73).
 
 ### M29 The scope of the preparation claim
 
-**Central question.** Which physical conclusions survive the stated model and metric?
+**Central question.** How can small errors in individual occupations accumulate into a distinguishable thermal state?
 
-**Understanding target.** Explain the assumptions of positive fixed temperature, one band, linear fermionic jumps, a positive lower rate cap and uniform stationary covariance error. Distinguish relaxation of occupations, finite-ring state error and implementation costs.
+**Understanding target.** Express finite-ring trace distance as the variation distance between Bernoulli products. Relate it to the Euclidean norm of the occupation errors and recover the target mode error scale $`\varepsilon/\sqrt N`$ when all $`N`$ modes have errors of the same order.
 
 **Dependencies and story role.** M05, M08–M09, M20 and M28. This interprets the theorem with its resources and limitations.
 
-**Conceptual connection.** Rational approximants and the Markov generator are established ingredients. Their physical realization under the rate cap and the accuracy comparison are the focus of this project. Explain why making the chain colder at fixed error is a different limit from demanding higher precision at fixed temperature.
+**Conceptual connection.** The diagonal stationary and target states share a momentum occupation basis. A receiver distinguishing the whole states can use the joint occupation record. The tensorization bound quantifies the resulting accumulation across momenta with different probabilities.
 
-**Sources.** [Implications](../science/implications.md), [Related work](../references/RELATED_WORK.md).
+**Sources.** [Product-state error](../science/finite_ring_optimum.md#whole-state-error-is-set-by-the-root-sum-of-squared-mode-errors), [Related work](../references/RELATED_WORK.md).
 
 ### M30 The complete range and rate comparison
 
 **Central question.** What changes when the same peak-rate budget permits different relaxation spectra?
 
-**Understanding target.** Reconstruct the chain of implications from jump diameter to positive gain and loss polynomials, occupation ratio and rate cap. State the matched flat and fixed-positive-tolerance error orders and identify the crossover exponent $`\kappa`$. Explain when a shrinking tolerance improves on the flat error scale. Identify the remaining question about the leading coefficient of the superexponential error law for intermediate exponential tolerances.
+**Understanding target.** Reconstruct the chain from jump diameter to positive gain/loss polynomials, occupation ratio and rate cap. State the uniform covariance laws and the crossover scale $`e^{-\kappa R}`$. For a finite ring, use the sampled quadratic bounds to derive both jump-diameter laws at fixed whole-state trace error.
 
 **Dependencies and story role.** M12–M29. This integrates the method, converses, witness and crossover.
 
-**Conceptual connection.** An exact rate constraint can change the approximation class and hence the range required for high precision. The construction retains finite spatial support and uniformly positive occupation relaxation throughout the comparison.
+**Conceptual connection.** The rate band controls the approximation class. Discrete orthogonality prevents a ring-dependent generator from avoiding the resulting support cost by tuning coefficients between momenta.
 
-**Sources.** [Scientific overview](../science/README.md), [Minimax bounds](../science/minimax.md), [Crossover](../science/crossover.md).
+**Sources.** [Scientific overview](../science/README.md), [Minimax bounds](../science/minimax.md), [Crossover](../science/crossover.md), [Optimal diameter on a ring](../science/finite_ring_optimum.md).

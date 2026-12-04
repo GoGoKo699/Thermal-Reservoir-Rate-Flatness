@@ -1,6 +1,6 @@
 # Thermal Reservoir Rate Flatness
 
-The project studies strict spatial support for autonomous linear gain and loss on a half-filled fermionic hopping chain. The resource is jump diameter R. The rate budget is 1 - eta <= Gamma(k) <= 1 for every momentum. The error is the supremum of the absolute occupation error, equivalent to covariance operator norm error, at fixed B = 2 beta |J| > 0.
+The project studies strict spatial support for autonomous linear gain and loss on a fermionic hopping chain at fixed B = 2 beta |J| > 0 and zero chemical potential. The resource is jump diameter R. The rate budget is 1 - eta <= Gamma(k) <= 1. The continuum result uses uniform occupation error. The finite-ring result uses whole-state trace distance and permits the rate band to hold only at the sampled momenta.
 
 ## Reading routes
 
@@ -8,7 +8,8 @@ The project studies strict spatial support for autonomous linear gain and loss o
 - For physical assumptions and actual realization, read science/model.md. Momentum gain and loss are nonnegative trigonometric polynomials of degree at most R, and scalar spectral factorization realizes them with two translated jump templates.
 - For the exact flat-rate error and the sharp leading asymptotic at any fixed positive tolerance, read science/minimax.md. The flat lower bound uses a Fourier tail. The positive-tolerance lower bound uses finite differences. The construction uses a diagonal Padé approximant and a common positive polynomial factor.
 - For tolerances that decrease with range, read science/crossover.md. The error improves to little-o of the flat scale exactly when the ratio of tolerance to the flat scale tends to infinity. The quantitative coefficient inside the exponentially shrinking regime need not be optimal.
-- For finite rings, detailed rate ratios, translation averaging and the cold limit, read science/implications.md. Continuous momentum uniformity, global trace accuracy and hardware implementation are distinct quantities.
+- For optimal whole-state trace accuracy on finite rings, read science/finite_ring_optimum.md. For s = log(N)/2 + log(1/epsilon) = o(N), the minimum diameter is s/kappa + O(1) at a flat rate and (1 + o(1)) s/(2 log s) at fixed positive rate variation. Here kappa = asinh(pi/B).
+- For detailed rate ratios, translation averaging and the cold limit, read science/implications.md.
 - For primary comparisons and attribution, read references/RELATED_WORK.md and references/references.bib.
 - For study, use the Rivas–Huelga bridge at learning/ANCHOR_BRIDGE.md and the project milestones at learning/MILESTONES.md.
-- For reproduction, read verification/README.md and run python3 verification/run_checks.py. The finite verifier checks quantitative examples and exact identities. The scientific pages prove the minimax asymptotics.
+- For reproduction, read verification/README.md and run python3 verification/run_checks.py and python3 verification/check_finite_ring.py. The second command certifies a whole-state separation on a 64-site ring with exact rational arithmetic.
