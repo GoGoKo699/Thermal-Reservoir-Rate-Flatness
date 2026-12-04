@@ -12,7 +12,7 @@ The gain/loss construction in both cases uses the same number of jump families, 
 
 For a finite ring, the target and stationary density matrices are products in the same occupation basis. Write $`m_B=1/(1+e^B)`$. If the stationary mode error is at most $`\varepsilon`$, then
 ```math
-\tfrac12\|\rho_*-\rho_\beta\|_1
+\tfrac12\left\|\rho_*-\rho_\beta\right\|_1
 \le \sqrt{\frac{N}{2m_B(1-m_B)}}\,\varepsilon.
 ```
 Indeed the relative entropy from a Bernoulli law of parameter $`r`$ to one of parameter $`f`$ is bounded above by its chi-squared divergence $`(r-f)^2/[f(1-f)]`$. Sum over independent momenta and apply Pinsker's inequality. The [finite-ring theorem](finite_ring_optimum.md) gives a converse in terms of the root sum of squared occupation errors and determines the optimal jump diameter for whole-state trace distance.
@@ -20,7 +20,7 @@ Indeed the relative entropy from a Bernoulli law of parameter $`r`$ to one of pa
 The many-body state approaches its finite-ring stationary state from any initial state with the sufficient bound
 
 ```math
-\tfrac12\|\rho_t-\rho_*\|_1\le 2N e^{-(1-\eta)t/2}.
+\tfrac12\left\|\rho_t-\rho_*\right\|_1\le 2N e^{-(1-\eta)t/2}.
 ```
 
 To see this, decompose the generator into its commuting momentum-mode terms, as in the [matrix-unit sectors](model.md#covariance-evolution-and-stationary-state). For any one mode, write its annihilator as $`\sigma_-\otimes S`$ with a diagonal parity string $`S`$ on the other modes. Conjugating by $`|0\rangle\langle0|\otimes I+|1\rangle\langle1|\otimes S`$ removes the string and leaves the occupation and its coherent phase term invariant. The resulting one-mode channel relaxes population differences by $`e^{-\Gamma(k)t}`$ and damps coherences by $`e^{-\Gamma(k)t/2}`$ up to a phase. For an arbitrary input matrix with an external reference, take its four mode blocks. Each block's trace norm is at most that of the whole matrix. The difference between the channel and its one-mode limiting map has two diagonal blocks, each bounded by $`e^{-\Gamma(k)t}`$ times the input trace norm, and two off-diagonal blocks bounded by $`e^{-\Gamma(k)t/2}`$ times that norm. Its diamond norm is thus at most $`4e^{-\Gamma(k)t/2}`$. The full channel and its limit are the products of the individual channels and their limits. Telescoping over the $`N`$ modes gives the claimed trace-distance bound.
@@ -46,18 +46,18 @@ To prove this, apply the mean value theorem to $`g(y)=\log((1-y)/y)`$ on $`[m_B/
 
 The high-precision range reduction is at fixed positive temperature. For a separate cold limit, fix $`0\le\eta\lt 1`$ and $`0\lt \varepsilon\le \tfrac14\tanh(1/2)`$ while $`B\to\infty`$. The least diameter is $`\Theta_{\eta,\varepsilon}(B)`$. For the lower bound, put $`r=p/\Gamma`$. The trigonometric Bernstein inequality and the rate cap give
 ```math
-\|r'\|_\infty\le \frac{2R}{1-\eta}.
+\left\|r'\right\|_\infty\le \frac{2R}{1-\eta}.
 ```
-The sup norms of $`p`$ and $`\Gamma`$ are at most one, and $`0\le r\le1`$. The target changes by $`\tanh(1/2)`$ between momenta with $`B\cos k=1`$ and $`B\cos k=-1`$. For $`B\ge2`$ those points are separated by at most $`4/B`$. An approximant at the specified accuracy must therefore have derivative of order $`B`$ somewhere. For the upper bound, convolve $`f_B`$ with the normalized nonnegative trigonometric kernel proportional to $`(\sin(mt/2)/\sin(t/2))^4`$. Its degree is $`2(m-1)`$, and its first absolute moment is $`O(1/m)`$. For this bound, the unnormalized integral is $`\Omega(m^3)`$ from $`|t|\le 1/m`$, and the moment numerator is $`O(m^2)`$ by the fourth-power bound $`O(\min(m,1/|t|)^4)`$ on $`[-\pi,\pi]`$. Since $`\|f_B'\|_\infty\le B/4`$, the convolution has uniform error $`O(B/m)`$ and lies in $`[0,1]`$. Use it as $`p`$ with $`q=1-p`$ for a flat-rate construction.
+The sup norms of $`p`$ and $`\Gamma`$ are at most one, and $`0\le r\le1`$. The target changes by $`\tanh(1/2)`$ between momenta with $`B\cos k=1`$ and $`B\cos k=-1`$. For $`B\ge2`$ those points are separated by at most $`4/B`$. An approximant at the specified accuracy must therefore have derivative of order $`B`$ somewhere. For the upper bound, convolve $`f_B`$ with the normalized nonnegative trigonometric kernel proportional to $`(\sin(mt/2)/\sin(t/2))^4`$. Its degree is $`2(m-1)`$, and its first absolute moment is $`O(1/m)`$. For this bound, the unnormalized integral is $`\Omega(m^3)`$ from $`|t|\le 1/m`$, and the moment numerator is $`O(m^2)`$ by the fourth-power bound $`O(\min(m,1/|t|)^4)`$ on $`[-\pi,\pi]`$. Since $`\left\|f_B'\right\|_\infty\le B/4`$, the convolution has uniform error $`O(B/m)`$ and lies in $`[0,1]`$. Use it as $`p`$ with $`q=1-p`$ for a flat-rate construction.
 
 ## Translation averaging on a ring
 
-There is also a covariance comparison if the generator has inhomogeneous gain/loss jumps. On a single-band ring with $`N\gt 2R`$, let $`P,Q`$ be the positive rate matrices for jumps supported in intervals of diameter at most $`R`$. Impose the operator cap $`(1-\eta)I\le D=P+Q\le I`$ and suppose its stationary covariance satisfies $`\|C-F\|\le \varepsilon`$, where $`F`$ is the Gibbs covariance of the translation-invariant hopping target. Let $`\mathcal T`$ denote translation averaging, use bars for averaged matrices, and write $`E=C-F`$. Averaging the stationary covariance equation gives
+There is also a covariance comparison if the generator has inhomogeneous gain/loss jumps. On a single-band ring with $`N\gt 2R`$, let $`P,Q`$ be the positive rate matrices for jumps supported in intervals of diameter at most $`R`$. Impose the operator cap $`(1-\eta)I\le D=P+Q\le I`$ and suppose its stationary covariance satisfies $`\left\|C-F\right\|\le \varepsilon`$, where $`F`$ is the Gibbs covariance of the translation-invariant hopping target. Let $`\mathcal T`$ denote translation averaging, use bars for averaged matrices, and write $`E=C-F`$. Averaging the stationary covariance equation gives
 ```math
 \overline{P}-\overline{D}F=\mathcal T\left(i[h,E]+\tfrac12\{D,E\}\right).
 ```
 The averaged matrices are circulant, so $`\overline{D}`$ commutes with $`F`$ and the averaged coherent commutator with $`F`$ vanishes. Positivity, the support constraint and the operator cap are preserved by translation averaging. The resulting translation-invariant generator has stationary covariance $`\overline{D}^{-1}\overline{P}`$, with error at most
 ```math
-\frac{1+2\|h\|}{1-\eta}\,\varepsilon.
+\frac{1+2\left\|h\right\|}{1-\eta}\,\varepsilon.
 ```
 The commutator term drops out if $`h`$ is translation invariant, since $`[h,\overline E]=0`$ in the one-band model. In the exactly flat case with translation-invariant $`h`$, the averaging does not increase the error. This comparison applies to the sampled ring and to a fixed-$`R`$ limit over growing rings with uniform constants. In that limit one may extract a convergent subsequence of the bounded degree-$`R`$ averaged rate coefficients, since the sample frequencies become dense and the coefficients are bounded by the sampled rate cap. The comparison is for linear gain/loss with no pairing and charges the one-particle Hamiltonian norm when it is inhomogeneous.
