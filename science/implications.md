@@ -15,7 +15,7 @@ For a finite ring, the target and stationary density matrices are products in th
 \tfrac12\|\rho_*-\rho_\beta\|_1
 \le \sqrt{\frac{N}{2m_B(1-m_B)}}\,\varepsilon.
 ```
-Indeed the relative entropy from a Bernoulli law of parameter $`r`$ to one of parameter $`f`$ is bounded above by its chi-squared divergence $`(r-f)^2/[f(1-f)]`$. Sum over independent momenta and apply Pinsker's inequality. A sharp converse for finite-ring trace distance is a separate optimization.
+Indeed the relative entropy from a Bernoulli law of parameter $`r`$ to one of parameter $`f`$ is bounded above by its chi-squared divergence $`(r-f)^2/[f(1-f)]`$. Sum over independent momenta and apply Pinsker's inequality. The [finite-ring theorem](finite_ring_optimum.md) gives a converse in terms of the root sum of squared occupation errors and determines the optimal jump diameter for whole-state trace distance.
 
 The many-body state approaches its finite-ring stationary state from any initial state with the sufficient bound
 
