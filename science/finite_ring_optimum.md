@@ -4,9 +4,9 @@ The [stationary covariance bounds](minimax.md) control each momentum occupation.
 
 ## Statement
 
-Use the [one-band gain/loss model](model.md) on an $`N`$-site periodic ring. The gain and loss rates $`p,q`$ are globally nonnegative trigonometric polynomials of degree at most $`R`$. The relaxation band $`1-\eta\le \Gamma(k)\le1`$, where $`\Gamma=p+q`$, need only hold at the sampled momenta $`K_N`$. The jump templates may depend on $`N`$. The target has mode occupations $`f_B(k)=(1+e^{B\cos k})^{-1}`$ with fixed $`B>0`$. Write $`D_{N,R}(\eta)`$ for the optimal stationary trace distance and $`R_{\rm tr}(N,\varepsilon,\eta)`$ for the least diameter giving distance at most $`\varepsilon`$.
+Use the [one-band gain/loss model](model.md) on an $`N`$-site periodic ring. The gain and loss rates $`p,q`$ are globally nonnegative trigonometric polynomials of degree at most $`R`$. The relaxation band $`1-\eta\le \Gamma(k)\le1`$, where $`\Gamma=p+q`$, need only hold at the sampled momenta $`K_N`$. The jump templates may depend on $`N`$. The target has mode occupations $`f_B(k)=(1+e^{B\cos k})^{-1}`$ with fixed $`B\gt 0`$. Write $`D_{N,R}(\eta)`$ for the optimal stationary trace distance and $`R_{\rm tr}(N,\varepsilon,\eta)`$ for the least diameter giving distance at most $`\varepsilon`$.
 
-Let $`\kappa=\operatorname{arsinh}(\pi/B)`$ and $`s=\tfrac12\log N+\log(1/\varepsilon)`$, with natural logarithms. For any fixed $`0<\varepsilon_{\max}<1`$, in the regime $`N\to\infty`$, $`0<\varepsilon\le\varepsilon_{\max}`$ and $`s=o(N)`$,
+Let $`\kappa=\mathrm{arsinh}(\pi/B)`$ and $`s=\tfrac12\log N+\log(1/\varepsilon)`$, with natural logarithms. For any fixed $`0\lt \varepsilon_{\max}\lt 1`$, in the regime $`N\to\infty`$, $`0\lt \varepsilon\le\varepsilon_{\max}`$ and $`s=o(N)`$,
 
 ```math
 \begin{aligned}
@@ -14,7 +14,7 @@ R_{\rm tr}(N,\varepsilon,0)
    &= \frac{s}{\kappa}+O_{B,\varepsilon_{\max}}(1),\\
 R_{\rm tr}(N,\varepsilon,\eta)
    &= (1+o(1))\,\frac{s}{2\log s}
-      &&\text{for every fixed }0<\eta<1 .
+      &&\text{for every fixed }0\lt \eta\lt 1 .
 \end{aligned}
 ```
 
@@ -26,28 +26,28 @@ The occupation eigenbasis is common to the two states. Their trace distance equa
 
 ```math
 c\,\min(1,S)
- \le \tfrac12\|\rho_*-\rho_\beta\|_1
+ \le \tfrac12\left\|\rho_*-\rho_\beta\right\|_1
  \le \min\left(1,\frac{S}{\sqrt{2m_B(1-m_B)}}\right),
 ```
 
-where $`c>0.1798`$ is universal. For the lower bound, each marginal variation is $`|\delta_k|`$ and Theorem 1 of [Kontorovich](https://arxiv.org/html/2409.10368v2) applies to arbitrary product marginals. For the upper bound, the one-mode relative entropy is at most its chi-squared divergence $`\delta_k^2/[f_B(k)(1-f_B(k))]`$. Add relative entropies and apply Pinsker’s inequality.
+where $`c\gt 0.1798`$ is universal. For the lower bound, each marginal variation is $`|\delta_k|`$ and Theorem 1 of [Kontorovich](https://arxiv.org/html/2409.10368v2) applies to arbitrary product marginals. For the upper bound, the one-mode relative entropy is at most its chi-squared divergence $`\delta_k^2/[f_B(k)(1-f_B(k))]`$. Add relative entropies and apply Pinsker’s inequality.
 
-For tolerances up to a fixed $`\varepsilon_{\max}<1`$, another lower bound is useful. The one-mode affinity is
+For tolerances up to a fixed $`\varepsilon_{\max}\lt 1`$, another lower bound is useful. The one-mode affinity is
 $`A_k=\sqrt{r_kf_B(k)}+\sqrt{(1-r_k)(1-f_B(k))}`$. Cauchy–Schwarz gives $`\delta_k^2\le 1-A_k^2\le 2(1-A_k)`$. Affinities multiply and the pointwise minimum of two masses is at most their geometric mean, so
 
 ```math
-\tfrac12\|\rho_*-\rho_\beta\|_1
+\tfrac12\left\|\rho_*-\rho_\beta\right\|_1
  \ge 1-\prod_k A_k
  \ge 1-e^{-S^2/2}.
 ```
 
-When the trace distance is at most $`\varepsilon\le c/2`$, the tensorization bound gives $`S\le\varepsilon/c`$. When $`c/2<\varepsilon\le\varepsilon_{\max}`$, the affinity bound gives $`S\le\sqrt{2\log(1/(1-\varepsilon_{\max}))}`$. Together they imply that $`S=O_{\varepsilon_{\max}}(\varepsilon)`$ is necessary, while $`S\le\varepsilon\sqrt{2m_B(1-m_B)}`$ is sufficient.
+When the trace distance is at most $`\varepsilon\le c/2`$, the tensorization bound gives $`S\le\varepsilon/c`$. When $`c/2\lt \varepsilon\le\varepsilon_{\max}`$, the affinity bound gives $`S\le\sqrt{2\log(1/(1-\varepsilon_{\max}))}`$. Together they imply that $`S=O_{\varepsilon_{\max}}(\varepsilon)`$ is necessary, while $`S\le\varepsilon\sqrt{2m_B(1-m_B)}`$ is sufficient.
 
 ## Exactly flat relaxation
 
 For $`R\le N/3`$ and sufficiently large $`N`$, sampled flatness implies $`\Gamma=1`$ throughout the circle, since a trigonometric polynomial of degree at most $`R`$ with more than $`2R`$ distinct zeros is zero. It suffices to use $`r_k=p(k)`$ on the grid.
 
-Let $`c_n`$ denote the continuous Fourier coefficients of $`f_B`$. The [thermal pole calculation](minimax.md#exactly-flat-total-rate) gives $`|c_n|\le C_Be^{-\kappa|n|}`$ for every $`n`$ and $`|c_n|\ge b_Be^{-\kappa n}`$ for all sufficiently large positive odd $`n`$. Choose an odd $`n>R`$ above that fixed threshold, with $`n-R=O_B(1)`$. Then $`n<N-R`$ and discrete orthogonality makes the sampled coefficient of $`p`$ vanish at $`n`$. The target’s sampled coefficient is
+Let $`c_n`$ denote the continuous Fourier coefficients of $`f_B`$. The [thermal pole calculation](minimax.md#exactly-flat-total-rate) gives $`|c_n|\le C_Be^{-\kappa|n|}`$ for every $`n`$ and $`|c_n|\ge b_Be^{-\kappa n}`$ for all sufficiently large positive odd $`n`$. Choose an odd $`n\gt R`$ above that fixed threshold, with $`n-R=O_B(1)`$. Then $`n\lt N-R`$ and discrete orthogonality makes the sampled coefficient of $`p`$ vanish at $`n`$. The target’s sampled coefficient is
 
 ```math
 \widetilde c_n=\frac1N\sum_{k\in K_N} f_B(k)e^{-ink}
@@ -67,13 +67,13 @@ The necessity and sufficiency in terms of $`S`$ give $`R_{\rm tr}=s/\kappa+O_{B,
 
 ## Fixed positive rate variation
 
-Consider first the continuum. For a fixed band tolerance $`0<\eta'<1`$, the [finite-difference lower bound](minimax.md#a-finite-difference-lower-bound-with-rate-tolerance) gives
+Consider first the continuum. For a fixed band tolerance $`0\lt \eta'\lt 1`$, the [finite-difference lower bound](minimax.md#a-finite-difference-lower-bound-with-rate-tolerance) gives
 $`E_R(\eta')\ge \exp[-2R\log R-C_{B,\eta'}R]`$ for large $`R`$. We compare the finite-ring problem to this continuum bound in the sampled quadratic norm, even when the rate band was imposed only on $`K_N`$.
 
 ### Extend the sampled rate band
 
-Denote the circle supremum norm by $`\|\cdot\|_\infty`$ and set $`d=\|\Gamma\|_\infty`$. Each point on the circle lies within $`\pi/N`$ of a sampled momentum. Bernstein’s trigonometric inequality gives
-$`\|\Gamma'\|_\infty\le Rd`$, so
+Denote the circle supremum norm by $`\left\|\cdot\right\|_\infty`$ and set $`d=\left\|\Gamma\right\|_\infty`$. Each point on the circle lies within $`\pi/N`$ of a sampled momentum. Bernstein’s trigonometric inequality gives
+$`\left\|\Gamma'\right\|_\infty\le Rd`$, so
 
 ```math
 d\le 1+\frac{\pi R}{N}d,\qquad
@@ -83,23 +83,23 @@ d\le 1+\frac{\pi R}{N}d,\qquad
 For $`\pi R/N\le(1-\eta)/4`$, these imply $`d\le2`$, $`\Gamma\ge(1-\eta)/2`$ and $`\Gamma/d\ge(1-\eta)/2`$. The last bound uses $`1/d\ge1-\pi R/N`$. Scaling both rates by $`1/d`$ preserves nonnegativity, the degree and the stationary ratio. It places the pair in the continuum rate band for $`\eta'=(1+\eta)/2`$. The unscaled residual $`g=p-\Gamma f_B`$ therefore satisfies
 
 ```math
-\|g\|_\infty\ge \frac{1-\eta}{2}\exp[-2R\log R-C_{B,\eta'}R].
+\left\|g\right\|_\infty\ge \frac{1-\eta}{2}\exp[-2R\log R-C_{B,\eta'}R].
 ```
 
 ### Transfer the residual to the sampled norm
 
-Write $`\|g\|_{2,N}^2=N^{-1}\sum_{k\in K_N}|g(k)|^2`$. Since $`\Gamma\le1`$ on the sample, $`S/\sqrt N\ge\|g\|_{2,N}`$. Let $`g_M`$ be the Fourier truncation of $`g`$ to frequencies $`|m|\le M`$, with $`M>R`$. The coefficients of $`\Gamma`$ have modulus at most $`d\le2`$. For $`|m|>R`$, $`p`$ has no contribution and $`\widehat g_m=-\sum_{|j|\le R}\widehat\Gamma_jc_{m-j}`$. Thus
+Write $`\left\|g\right\|_{2,N}^2=N^{-1}\sum_{k\in K_N}|g(k)|^2`$. Since $`\Gamma\le1`$ on the sample, $`S/\sqrt N\ge\left\|g\right\|_{2,N}`$. Let $`g_M`$ be the Fourier truncation of $`g`$ to frequencies $`|m|\le M`$, with $`M\gt R`$. The coefficients of $`\Gamma`$ have modulus at most $`d\le2`$. For $`|m|\gt R`$, $`p`$ has no contribution and $`\widehat g_m=-\sum_{|j|\le R}\widehat\Gamma_jc_{m-j}`$. Thus
 
 ```math
-\tau_M=\|g-g_M\|_\infty
+\tau_M=\left\|g-g_M\right\|_\infty
  \le C_B(R+1)e^{-\kappa(M-R)} .
 ```
 
-If $`2M<N`$, the normalized sampled and circle quadratic norms of $`g_M`$ agree by orthogonality. Bounding its pointwise value by the Cauchy–Schwarz inequality for its $`2M+1`$ coefficients gives
+If $`2M\lt N`$, the normalized sampled and circle quadratic norms of $`g_M`$ agree by orthogonality. Bounding its pointwise value by the Cauchy–Schwarz inequality for its $`2M+1`$ coefficients gives
 
 ```math
-\|g\|_\infty
- \le \tau_M+\sqrt{2M+1}\bigl(\|g\|_{2,N}+\tau_M\bigr).
+\left\|g\right\|_\infty
+ \le \tau_M+\sqrt{2M+1}\bigl(\left\|g\right\|_{2,N}+\tau_M\bigr).
 ```
 
 Take $`M=\lceil A_{B,\eta} R\log(R+2)\rceil`$ with $`A_{B,\eta}`$ large enough that the two tail terms in this inequality sum to at most half the continuum residual lower bound, for all sufficiently large $`R`$. The loss $`\sqrt{2M+1}`$ changes the logarithmic error by $`O(\log(R+2))`$. Consequently, for fixed $`B,\eta`$ and large $`R`$ with $`R\log(R+2)\le c_{B,\eta}N`$ for a sufficiently small constant,
@@ -109,13 +109,13 @@ Take $`M=\lceil A_{B,\eta} R\log(R+2)\rceil`$ with $`A_{B,\eta}`$ large enough t
 ```
 
 The continuum Padé rates already satisfy the sampled band, and give
-$`S/\sqrt N\le\exp[-2R\log R+O_{B,\eta}(R)]`$. Requiring $`S`$ of order $`\varepsilon`$ therefore reduces radius selection to $`2R\log R=s+O_{B,\eta,\varepsilon_{\max}}(R)`$. For any fixed $`0<a<1`$, the radii nearest $`(1-a)s/(2\log s)`$ and $`(1+a)s/(2\log s)`$ are respectively impossible and sufficient for large $`N`$. Both lie in the sampled proof regime because $`s=o(N)`$. Lower diameters are excluded by inclusion of the feasible rate families as $`R`$ increases.
+$`S/\sqrt N\le\exp[-2R\log R+O_{B,\eta}(R)]`$. Requiring $`S`$ of order $`\varepsilon`$ therefore reduces radius selection to $`2R\log R=s+O_{B,\eta,\varepsilon_{\max}}(R)`$. For any fixed $`0\lt a\lt 1`$, the radii nearest $`(1-a)s/(2\log s)`$ and $`(1+a)s/(2\log s)`$ are respectively impossible and sufficient for large $`N`$. Both lie in the sampled proof regime because $`s=o(N)`$. Lower diameters are excluded by inclusion of the feasible rate families as $`R`$ increases.
 
 ## A finite ring with certified separation
 
-Take $`B=1`$, $`N=64`$ and $`R=6`$. The first missing odd frequency is $`n=7`$. The [pole bound](../verification/README.md) gives $`|c_7|>1.32260381659\times10^{-6}`$. To certify sampling, use the contour $`|z|=2`$. There, $`|\operatorname{Im}[(z+z^{-1})/2]|\le3/4`$ and $`\operatorname{Re}(1+\exp[(z+z^{-1})/2])\ge1`$. It follows that $`|c_m|\le2^{-|m|}`$, using the evenness of the symbol for negative indices. The alias sum at frequency 7 is less than $`2^{-56}`$. Thus every flat range-six construction has $`S^2\ge64(1.3\times10^{-6})^2`$. The affinity lower bound implies trace distance greater than $`10^{-11}`$.
+Take $`B=1`$, $`N=64`$ and $`R=6`$. The first missing odd frequency is $`n=7`$. The [pole bound](../verification/README.md) gives $`|c_7|\gt 1.32260381659\times10^{-6}`$. To certify sampling, use the contour $`|z|=2`$. There, $`|\mathrm{Im}[(z+z^{-1})/2]|\le3/4`$ and $`\mathrm{Re}(1+\exp[(z+z^{-1})/2])\ge1`$. It follows that $`|c_m|\le2^{-|m|}`$, using the evenness of the symbol for negative indices. The alias sum at frequency 7 is less than $`2^{-56}`$. Thus every flat range-six construction has $`S^2\ge64(1.3\times10^{-6})^2`$. The affinity lower bound implies trace distance greater than $`10^{-11}`$.
 
-For $`\eta=0.12`$ the [range-six Padé witness](../verification/README.md) has uniform mode error less than $`8.69\times10^{-14}`$. At $`B=1`$, $`m_B(1-m_B)>3/16`$ follows from $`e<3`$. The trace upper bound is less than $`14(8.69\times10^{-14})<10^{-11}`$. The [verifier](../verification/README.md) checks these endpoint inequalities in rational arithmetic.
+For $`\eta=0.12`$ the [range-six Padé witness](../verification/README.md) has uniform mode error less than $`8.69\times10^{-14}`$. At $`B=1`$, $`m_B(1-m_B)\gt 3/16`$ follows from $`e\lt 3`$. The trace upper bound is less than $`14(8.69\times10^{-14})\lt 10^{-11}`$. The [verifier](../verification/README.md) checks these endpoint inequalities in rational arithmetic.
 
 ## Time from an arbitrary input
 

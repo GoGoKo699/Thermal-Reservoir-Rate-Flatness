@@ -66,7 +66,7 @@ Let $`m_B=(1+e^B)^{-1}`$. If $`\varepsilon\lt m_B/2`$, the error and rate bounds
 ```math
 u(x)=e^x p(x)-q(x)=(1+e^x)\bigl[p(x)-f(x)\Gamma(x)\bigr],
 \qquad
-\|u\|_\infty\le (1+e^B)\varepsilon.
+\left\|u\right\|_\infty\le (1+e^B)\varepsilon.
 ```
 
 Take $`h=2B/(2R+1)`$ and define the shift $`T_h v(x)=v(x+h)`$ and the forward difference $`\Delta_h=T_h-I`$. Since $`\Delta_h^{R+1}q=0`$, applying $`\Delta_h^{R+1}`$ to $`u`$ gives
@@ -135,7 +135,7 @@ Q_n(x)=P_n(x)+P_n(-x)\longrightarrow Q(x)=2\cosh(x/2).
 
 The occupation $`P_n(-x)/Q_n(x)`$ has error at most $`\exp[-2n\log n+O_B(n)]`$, since its difference from $`f(x)`$ is the Padé remainder divided by $`Q_n(x)(1+e^x)`$, whose denominator is bounded below on the band.
 
-The Padé rates use a common positive multiplier to fit a prescribed rate tolerance. Fix $`\eta\gt 0`$ and choose a real polynomial $`s`$ of degree $`M`$ so that $`\|sQ-1\|_\infty\le\eta/8`$. Uniform polynomial approximation to $`1/Q`$ on the band gives such a polynomial, and the inequality makes $`s`$ positive there. For all sufficiently large $`n`$, $`\|sQ_n-1\|_\infty\le\eta/4`$. Set
+The Padé rates use a common positive multiplier to fit a prescribed rate tolerance. Fix $`\eta\gt 0`$ and choose a real polynomial $`s`$ of degree $`M`$ so that $`\left\|sQ-1\right\|_\infty\le\eta/8`$. Uniform polynomial approximation to $`1/Q`$ on the band gives such a polynomial, and the inequality makes $`s`$ positive there. For all sufficiently large $`n`$, $`\left\|sQ_n-1\right\|_\infty\le\eta/4`$. Set
 
 ```math
 p(x)=\frac{s(x)P_n(-x)}{1+\eta/4},
