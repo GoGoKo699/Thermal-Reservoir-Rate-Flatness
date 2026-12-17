@@ -337,9 +337,9 @@ The selected source is Ángel Rivas and Susana F. Huelga, *Open Quantum Systems.
 
 **Dependencies and story role.** M14–M15 and M25–M26. This resolves the crossover exponent at equality.
 
-**Conceptual connection.** The later pole parameters accumulate inside the disk. Analyticity rules out that limit, so a ripple bounded by a fixed multiple of $`e^{-\kappa R}`$ cannot give error of smaller order. As the ratio of the tolerance to this scale tends to infinity, controlling successively more pole contributions makes the error strictly smaller in order.
+**Conceptual connection.** The later pole parameters accumulate inside the disk. Analyticity rules out that limit, so a ripple bounded by a fixed multiple of $`e^{-\kappa R}`$ cannot give error of smaller order. As the ratio of the tolerance to this scale tends to infinity, controlling successively more pole contributions makes the error strictly smaller in order. In the near-critical window, explain how projecting the nearest-pole indicator with a weighted polynomial makes its first moments vanish; connect the coefficient budget, the two interpolation errors, and the positive moment converse to the sharp normalized log error $`-(2/\kappa+o(1))\log M_R\log\log M_R`$.
 
-**Sources.** [Critical-scale lower bound](../science/crossover.md#the-critical-scale), [Improvement above the critical scale](../science/crossover.md#improvement-for-a-diverging-prefactor).
+**Sources.** [Critical-scale lower bound](../science/crossover.md#the-critical-scale), [Improvement above the critical scale](../science/crossover.md#improvement-for-a-diverging-prefactor), [Sharp quantitative prefactor](../science/critical_prefactor.md).
 
 ### M28 Exact stationarity and finite rings
 
@@ -369,10 +369,10 @@ The selected source is Ángel Rivas and Susana F. Huelga, *Open Quantum Systems.
 
 **Central question.** What changes when the same peak-rate budget permits different relaxation spectra?
 
-**Understanding target.** Reconstruct the chain from jump diameter to positive gain/loss polynomials, occupation ratio and rate cap. State the uniform covariance laws and the crossover scale $`e^{-\kappa R}`$. For a finite ring, use the sampled quadratic bounds to derive both jump-diameter laws at fixed whole-state trace error.
+**Understanding target.** Reconstruct the chain from jump diameter to positive gain/loss polynomials, occupation ratio and rate cap. State the uniform covariance laws, the crossover scale $`e^{-\kappa R}`$, and the quantitative near-critical window with its assumptions on the growing prefactor. For a finite ring, use the sampled quadratic bounds to derive both jump-diameter laws at fixed whole-state trace error.
 
 **Dependencies and story role.** M12–M29. This integrates the method, converses, witness and crossover.
 
 **Conceptual connection.** The rate band controls the approximation class. Discrete orthogonality prevents a ring-dependent generator from avoiding the resulting support cost by tuning coefficients between momenta.
 
-**Sources.** [Scientific overview](../science/README.md), [Minimax bounds](../science/minimax.md), [Crossover](../science/crossover.md), [Optimal diameter on a ring](../science/finite_ring_optimum.md).
+**Sources.** [Scientific overview](../science/README.md), [Minimax bounds](../science/minimax.md), [Crossover](../science/crossover.md), [Quantitative prefactor](../science/critical_prefactor.md), [Optimal diameter on a ring](../science/finite_ring_optimum.md).
