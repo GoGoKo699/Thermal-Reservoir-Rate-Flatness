@@ -1,6 +1,6 @@
 # Quantitative crossover just above critical rate flatness
 
-Use the scalar finite-support [gain/loss model](model.md) at fixed positive $`B`$, with optimal uniform stationary covariance error $`E_R(\eta_R)`$ and total relaxation rate in $`[1-\eta_R,1]`$. The [crossover theorem](crossover.md) establishes the critical scale $`e^{-\kappa R}`$, where $`\kappa=\operatorname{arsinh}(\pi/B)`$. Here we determine the optimal error immediately above that scale, including the leading coefficient.
+Use the scalar finite-support [gain/loss model](model.md) at fixed positive $`B`$, with optimal uniform stationary covariance error $`E_R(\eta_R)`$ and total relaxation rate in $`[1-\eta_R,1]`$. The [crossover theorem](crossover.md) establishes the critical scale $`e^{-\kappa R}`$, where $`\kappa=\mathrm{arsinh}(\pi/B)`$. Here we determine the optimal error immediately above that scale, including the leading coefficient.
 
 Define
 
@@ -29,7 +29,7 @@ A polynomial increase in the tolerance above the critical, exponentially small r
 Reflect the rates and average them under the shift by $`\pi`$ followed by gain/loss interchange, as in the [critical-scale proof](crossover.md#the-critical-scale). The error cannot increase: the averaged occupation is a rate-weighted average of two occupations compared to the same target. The resulting $`\Gamma`$ is even, real and has only even Fourier modes, with degree at most $`r=2\lfloor R/2\rfloor`$. Replacing $`R`$ by $`r`$ in the normalization changes the logarithms by bounded constants. Write $`M=\eta_R/t_0^r`$ and $`Y=\log M\log\log M`$, where
 
 ```math
-\kappa_m=\operatorname{arsinh}\left(\frac{(2m+1)\pi}{B}\right),
+\kappa_m=\mathrm{arsinh}\left(\frac{(2m+1)\pi}{B}\right),
 \quad
 t_m=e^{-\kappa_m},\quad x_m=t_m^2,
 \quad
