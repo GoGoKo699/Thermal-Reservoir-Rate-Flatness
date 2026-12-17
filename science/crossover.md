@@ -16,6 +16,8 @@ If $`\eta_R=e^{-\alpha R}`$ with $`0\lt \alpha\lt \kappa`$, then for every $`\ka
 
 The critical-scale result includes every fixed prefactor at $`\alpha=\kappa`$. The last bound proves superexponential accuracy below that exponent. The optimal leading coefficient for $`0\lt \alpha\lt \kappa`$ remains open here.
 
+The [near-critical prefactor theorem](critical_prefactor.md) strengthens the qualitative equivalence: if $`M_R=\eta_R e^{\kappa R}\to\infty`$ and $`\log M_R\log\log M_R=o(R)`$, the normalized log error is $`-(2/\kappa+o(1))\log M_R\log\log M_R`$. The proof uses a different weighted pole-moment projection and a matching quantitative converse. It does not settle the fixed-exponent subcritical bound above.
+
 The equivalence applies along subsequences as well. An unbounded ratio has a subsequence tending to infinity, which yields an improvement on that subsequence. A full-sequence improvement requires the ratio itself to tend to infinity.
 
 ## The critical scale
